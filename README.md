@@ -55,3 +55,7 @@ Alto número de ligações ao call center está associado ao churn
 Atrasos frequentes em pagamentos aumentam significativamente o risco de cancelamento
 
 Contratos mais longos tendem a reter mais clientes
+
+## 📚 Referência de Estudo
+
+Este projeto foi desenvolvido com base em um curso gratuito da plataforma Jornada Python, com adaptações e personalizações realizadas durante o aprendizado.
